@@ -136,6 +136,11 @@ public class FireStartManager
         int startIndex,
         Comparison<GearItem> comparison)
     {
+        if (list.Count == 0)
+        {
+            return 0;
+        }
+        
         var index = startIndex;
         if (index >= list.Count)
         {
